@@ -179,6 +179,10 @@
     </div>
   </div>
 
+  <audio id="scary-sound" loop>
+    <source src="./sounds/halloween-scary-sound-410561.mp3" type="audio/mpeg">
+  </audio>
+
   <script>
     // Floating Halloween particles
     const emojis = ['🦇', '🎃', '💀', '🕷️', '👁️‍🗨️'];
@@ -195,6 +199,11 @@
     }
 
     setInterval(createFloatingEmoji, 1000);
+
+    document.body.addEventListener('click', () => {
+      const audio = document.getElementById('scary-sound');
+      audio.play();
+    }, { once: true });
   </script>
 </body>
 </html>
